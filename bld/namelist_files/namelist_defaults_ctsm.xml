@@ -2239,18 +2239,33 @@ lnd/clm2/surfdata_esmf/NEON/ctsm5.4.0/surfdata_1x1_NEON_TOOL_hist_2000_78pfts_c2
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_h-3-1_2022-2500_ne16np4_c20261127.nc</fluh_timeseries>
 <fluh_timeseries hgrid="ne16np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-hl"
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_hl-3-1_2022-2500_ne16np4_c20261127.nc</fluh_timeseries>
+<!-- no fluh3 for l yet-->
+<!-- ln has no extensions yet-->
+<fluh_timeseries hgrid="ne16np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-ln"
+>lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_ln_2022-2100_ne16np4_c261117.nc</fluh_timeseries>
 <fluh_timeseries hgrid="ne16np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-m"
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_m-3-1_2022-2500_ne16np4_c20261127.nc</fluh_timeseries>
+<!--ml has no extensions yet-->
+<fluh_timeseries hgrid="ne16np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-ml"
+>lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_ml_2022-2100_ne16np4_c261117.nc</fluh_timeseries>
 <fluh_timeseries hgrid="ne16np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-vl"
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_vl-3-1_2022-2500_ne16np4_c20261127.nc</fluh_timeseries>
+
 
 
 <fluh_timeseries hgrid="ne30np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-h"
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_h-3-1_2022-2500_ne30np4_c20261127.nc</fluh_timeseries>
 <fluh_timeseries hgrid="ne30np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-hl"
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_hl-3-1_2022-2500_ne30np4_c20261127.nc</fluh_timeseries>
+<!-- no fluh3 for l yet-->
+<!-- ln has no extensions yet-->
+<fluh_timeseries hgrid="ne30np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-ln"
+>lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_ln-3-1_2022-2500_ne30np4_c20261127.nc</fluh_timeseries>
 <fluh_timeseries hgrid="ne30np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-m"
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_m-3-1_2022-2500_ne30np4_c20261127.nc</fluh_timeseries>
+<!-- ml has no extensions yet-->
+<fluh_timeseries hgrid="ne30np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-ml"
+>lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_ml-3-1_2022-2500_ne30np4_c20261127.nc</fluh_timeseries>
 <fluh_timeseries hgrid="ne30np4.pg3" sim_year_range="1850-2100" use_fates=".true." esm="noresm" ssp_rcp="scen7-vl"
 >lnd/clm2/surfdata_esmf/ctsm5.4.0/fates_LU_data_CMIP7/LUH3_timeseries_vl-3-1_2022-2500_ne30np4_c20261127.nc</fluh_timeseries>
 
@@ -2482,7 +2497,7 @@ lnd/clm2/surfdata_esmf/NEON/ctsm5.4.0/surfdata_1x1_NEON_TOOL_hist_2000_78pfts_c2
 <model_year_align_popdens                 cnfireson=".true." sim_year_range="1850-2100"  >2015</model_year_align_popdens>
 
 
-<stream_year_first_popdens cmip_era="cmip7" esm="noresm" cnfireson=".true." sim_year_range="1850-2100" >2015</stream_year_first_popdens>
+<stream_year_first_popdens cmip_era="cmip7" esm="noresm" cnfireson=".true." sim_year_range="1850-2100" >2022</stream_year_first_popdens>
 <model_year_align_popdens  cmip_era="cmip7" esm="noresm" cnfireson=".true." sim_year_range="1850-2100" >2022</model_year_align_popdens>
 <stream_year_last_popdens  cmip_era="cmip7" esm="noresm" cnfireson=".true." sim_year_range="1850-2100" >2300</stream_year_last_popdens>
 
