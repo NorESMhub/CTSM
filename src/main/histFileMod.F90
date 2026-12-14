@@ -2584,6 +2584,7 @@ contains
        call ncd_defdim(lnfid, 'fates_levlanduse', n_landuse_cats, dimid)
        call ncd_defdim(lnfid, 'fates_levlulu', n_landuse_cats * n_landuse_cats, dimid)
        call ncd_defdim(lnfid, 'fates_levlupft', n_landuse_cats * numpft_fates, dimid)
+       call ncd_defdim(lnfid, 'fates_levlusc', n_landuse_cats * nlevsclass, dimid)
     end if
 
     if ( .not. lhistrest )then
@@ -5814,6 +5815,8 @@ contains
        num2d = n_landuse_cats * n_landuse_cats
     case ('fates_levlupft')
        num2d = n_landuse_cats * numpft_fates
+    case ('fates_levlusc')
+       num2d = n_landuse_cats * nlevsclass
     case('cft')
        if (cft_size > 0) then
           num2d = cft_size
