@@ -55,4 +55,4 @@ hist_fincl5 = 'TSA', 'SOILWATER_10CM'
 hist_mfilt(6) = 1
 hist_nhtfrq(6) = -8760
 hist_avgflag_pertape(6) = "I"
-hist_fincl6 = 'FATES_VEGC_LU'
+hist_fincl6 = 'FATES_VEGC_LU', 'FATES_PATCHAREA_LU', 'FATES_FRACTION'
